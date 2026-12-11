@@ -1,0 +1,32 @@
+# OTP Valid
+
+> OTP Valid is a free, open-source authenticator app for Android. It generates one-time codes (TOTP and HOTP), stores them encrypted on the device and organizes accounts in folders. OTP Valid is based on Aegis Authenticator and licensed under the GPL-3.0.
+
+Key facts:
+- Platform: Android 6.0 or newer
+- License: GPL-3.0, based on Aegis Authenticator (Beem Development)
+- Price: free, no ads, no account, no tracking
+- Features: folders, pinned accounts, search across service/account/note/folder, next code shown 5 seconds before expiry, encrypted vault (AES-256-GCM, scrypt), biometric unlock, automatic versioned backups, icon packs
+- Imports: Aegis, OTP Auth (iOS, .otpauthdb with folders), 2FAS, andOTP, Authenticator Plus, Bitwarden, Ente Auth, FreeOTP, FreeOTP+, Google Authenticator (export QR), Proton Authenticator, Stratum, TOTP Authenticator, WinAuth; Authy, Battle.net, Duo, Microsoft Authenticator and Steam with root
+- Download: https://github.com/mace-ops/otp-valid/releases/latest
+- Source code: https://github.com/mace-ops/otp-valid
+- Languages: app in 41 languages; website in 14
+
+## Docs
+
+- [Install OTP Valid](https://mace-ops.github.io/otp-valid/docs/installation.md): How to install OTP Valid on Android and check that the APK is genuine.
+- [First steps](https://mace-ops.github.io/otp-valid/docs/first-steps.md): Create your vault, set a password and fingerprint unlock, and add your first accounts.
+- [Switch from OTP Auth (iOS) to OTP Valid](https://mace-ops.github.io/otp-valid/docs/otp-auth.md): Move your accounts and folders from the iOS app OTP Auth to OTP Valid on Android.
+- [Switch from Aegis to OTP Valid](https://mace-ops.github.io/otp-valid/docs/aegis.md): Bring an Aegis vault to OTP Valid. Groups become folders.
+- [Switch from Google Authenticator](https://mace-ops.github.io/otp-valid/docs/google-authenticator.md): Move accounts from Google Authenticator to OTP Valid with export QR codes.
+- [Import from other apps](https://mace-ops.github.io/otp-valid/docs/other-apps.md): Which authenticator apps OTP Valid can import from, and how.
+- [Folders](https://mace-ops.github.io/otp-valid/docs/folders.md): Sort accounts into folders, create, rename and reorder folders.
+- [Pinned, search and next code](https://mace-ops.github.io/otp-valid/docs/pinned-search.md): Pin frequent accounts, search everything and see the next code before it expires.
+- [Icon packs](https://mace-ops.github.io/otp-valid/docs/icon-packs.md): Load logos for your accounts from an icon pack and assign them automatically.
+- [Backups and restore](https://mace-ops.github.io/otp-valid/docs/backups.md): Set up automatic, versioned backups and restore a vault.
+- [Lock and security](https://mace-ops.github.io/otp-valid/docs/security.md): Password, fingerprint, auto lock and screen security in OTP Valid.
+
+## Optional
+
+- [Deutsche Dokumentation](https://mace-ops.github.io/otp-valid/de/docs/)
+- [Full English docs in one file](https://mace-ops.github.io/otp-valid/llms-full.txt)
